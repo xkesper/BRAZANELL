@@ -1,0 +1,25 @@
+{
+  "name": "BRAZANELL Assistência",
+  "short_name": "BRAZANELL",
+  "description": "Assistência técnica & celulares em Curitiba-PR",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0a0a0f",
+  "theme_color": "#00c8ff",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/felixxx.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/felixxx.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
